@@ -404,7 +404,8 @@
     "reference-scale": "Escala de referencia",
     "lot-image": "Imagen de la Chacra",
     "field-image": "Imagen de establecimiento",
-    "total-eiq": "Total EIQ"
+    "total-eiq": "Total EIQ",
+    "no-data": "Sin datos de EIQ"
   },
   "HISTORY": {
     "history": "Historial",
