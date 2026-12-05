@@ -436,7 +436,8 @@
         "reference-scale": "Escala de referencia",
         "lot-image": "Imagen de lote",
         "field-image": "Imagen de establecimiento",
-        "total-eiq": "Total EIQ"
+        "total-eiq": "Total EIQ",
+        "no-data": "No EIQ data"
     },
     "HISTORY": {
         "history": "Historial",
@@ -778,5 +779,8 @@
         "finished-area": "Finished area",
         "max-progress": "Maximum progress allowed",
         "current-progress": "Current progress"
+    },
+    "ADD-SPRAY": {
+        "periurban-invalid-product": "Product not allowed: The product \"{{products}}\" could not be added because its toxicological category is not allowed for periurban lots. Only Green Band (Class 4) and Blue Band (Class 3) products are allowed for periurban lots."
     }
 }
